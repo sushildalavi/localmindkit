@@ -1,7 +1,7 @@
 import Foundation
 
-/// Pure, deterministic ranking math. Kept separate from I/O so it is trivial
-/// to unit-test and reason about in interviews.
+/// Pure, deterministic ranking math. Kept separate from I/O so it is easy
+/// to unit-test.
 public enum Ranker {
   /// FTS5 bm25() returns a cost where lower is better and 0 is a perfect-ish
   /// match. Map it into a 0..1 "higher is better" score with a smooth decay.
